@@ -1,0 +1,6 @@
+{
+  "name": "Forma — Visual Page Builder & CMS Engine",
+  "description": "AST-based visual website builder and CMS studio with responsive breakpoints, custom component registry, undo/redo history, and AI page synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
